@@ -12,7 +12,7 @@ jobs:
       - name: Build
         run: |
           xcodebuild build \
-            -workspace Clip.xcworkspace \
+            -project Clip.xcodeproj \
             -scheme Clip \
             -configuration Release \
             -sdk iphoneos \
